@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Clothing Shop Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f9f9f9; margin: 0; color: #333; }
+    header { background: #222; color: #fff; padding: 1em; text-align: center; }
+    .container { max-width: 1200px; margin: 2em auto; padding: 0 1em; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap: 1em; }
+    .product-card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 2px 6px rgba(0,0,0,0.1); display: flex; flex-direction: column; }
+    .card-img { width: 100%; height: 260px; object-fit: cover; }
+    .card-body { padding: 1em; flex-grow: 1; display: flex; flex-direction: column; }
+    .card-body h3 { margin: 0 0 .5em; font-size: 1.2em; }
+    .card-body p { margin: .2em 0; flex-grow: 1; }
+    .price { font-size: 1.1em; font-weight: bold; color: #e74c3c; }
+    .actions { margin-top: 1em; display: flex; gap: .5em; }
+    .actions button { flex: 1; padding: 0.6em; border: none; background: #007bff; color: #fff; cursor: pointer; border-radius: 4px; }
+    .actions button.wish { background: #f39c12; }
+    @media (max-width: 600px) { .actions { flex-direction: column; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Clothing Collection</h1>
+  </header>
+  <div class="container">
+    <div class="product-grid">
+      <!-- Example Product Card -->
+      <div class="product-card">
+        <img src="https://via.placeholder.com/300x260?text=Dress+Item" alt="Dress Item" class="card-img" />
+        <div class="card-body">
+          <h3>Elegant Dress</h3>
+          <p>Stylish printed dress—perfect for summer evenings.</p>
+          <span class="price">₹2,499</span>
+          <div class="actions">
+            <button>Add to Cart</button>
+            <button class="wish">Wishlist</button>
+          </div>
+        </div>
+      </div>
+      <!-- Duplicate above block for more products -->
+      <!-- ... -->
+    </div>
+  </div>
+</body>
+</html>
